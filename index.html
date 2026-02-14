@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>Social-Media Design</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="#">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <button class="menu-toggle" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+    </button>
+    <div class="overlay" onclick="toggleMenu()"></div>
+    <div class="sidebar">
+        <a href="#" class="logo">
+            <img src="img/logo.png" alt="" style="width: 60px; margin: 10px 20px;"> 
+            <p style="color: #fff; font-size: 30px; font-family: fantasy;letter-spacing: 2.5px; font-weight: 100; margin: -55px 100px;">Proxima</p>
+        </a>
+        <div class="profile">
+            <div class="profile-img">
+                <img src="img/users.png" alt="">
+            </div>
+            <div class="name">
+                <h1>Janiy loe</h1>
+                <img src="img/verifed.png" alt="">
+            </div>
+            <span>@Janiyloe</span>
+        </div>
+        <div class="about">
+            <div class="box">
+                <h3>89</h3>
+                <span>Posts</span>
+            </div>
+            <div class="box">
+                <h3>12K</h3>
+                <span>Folowers</span>
+            </div>
+            <div class="box">
+                <h3>14</h3>
+                <span>Folowing</span>
+            </div>
+        </div>
+        <div class="menu">
+            <a href="#" class="active">
+                <span class="icon">
+                    <i class="fas fa-bars"></i>
+                    Feed
+                </span>
+            </a>
+            <a href="#">
+                <span class="icon">
+                    <i class="fa fa-search"></i>
+                    Explore
+                </span>
+            </a>
+            <a href="#">
+                <span class="icon">
+                    <i class="fa-regular fa-bell"></i>
+                    Notifications
+                </span>
+            </a>
+            <a href="#">
+                <span class="icon">
+                    <i class="fa-regular fa-envelope"></i>
+                    Messages
+                </span>
+            </a>
+            <a href="#">
+                <span class="icon">
+                    <i class="fa fa-paper-plane"></i>
+                    Direct
+                </span>
+            </a>
+            <a href="#">
+                <span class="icon">
+                    <i class="fa-regular fa-chart-bar"></i>
+                    Stats
+                </span>
+            </a>
+            <a href="#">
+                <span class="icon">
+                    <i class="fas fa-cog"></i>
+                    Setting
+                </span>
+            </a>
+            <a href="#">
+                <span class="icon">
+                    <i class="fas fa-sign-out-alt"></i>
+                   Log Out
+                </span>
+            </a>
+        </div>
+    </div>
+
+    <div class="main-home">
+        <div class="header">
+            <div class="search">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="search...">
+            </div>
+            <div class="header-content">
+                <i class="fa-regular fa-bell"></i>
+                <i class="fa-regular fa-envelope"></i>
+                <a href="#" class="btn">
+                    <i class="fa-regular fa-plus-circle"></i>
+                    <div class="btn-text">Add Photo</div>
+                </a>
+            </div>
+        </div>
+        <div class="stories-title">
+            <h1>Stories</h1>
+            <a href="#" class="btn">
+                <i class="fa-regular fa-play-circle"></i>
+                <div class="text">Watch all</div>
+            </a>
+        </div>
+        <div class="stories">
+            <div class="stories-img color">
+                <img src="img/users.png" alt="">
+                <div class="add">+</div>
+            </div>
+            <div class="stories-img">
+                <img src="img/avatar-1.jpg" alt="">
+            </div>
+            <div class="stories-img">
+                <img src="img/avatar-2.jpg" alt="">
+            </div>
+            <div class="stories-img">
+                <img src="img/avatar-3.jpg" alt="">
+            </div>
+            <div class="stories-img">
+                <img src="img/avatar-4.jpg" alt="">
+            </div>
+            <div class="stories-img">
+                <img src="img/avatar-9.jpg" alt="">
+            </div>
+            <div class="stories-img">
+                <img src="img/avatar-10.jpg" alt="">
+            </div>
+            <div class="stories-img">
+                <img src="img/avatar-11.jpg" alt="">
+            </div>
+            <div class="stories-img">
+                <img src="img/avatar-12.jpg" alt="">
+            </div>
+            <div class="stories-img">
+                <img src="img/car-10.jpg" alt="">
+            </div>
+            <div class="stories-img">
+                <img src="img/car-12.jpg" alt="">
+            </div>
+            <div class="stories-img">
+                <img src="img/car-11.jpg" alt="">
+            </div>
+            <div class="stories-img">
+                <img src="img/car-7.jpg" alt="">
+            </div>
+        </div>
+        <div class="feed">
+            <h1>Feed</h1>
+            <div class="feed-text">
+                <h2>Latest</h2>
+                <span>Populer</span>
+            </div>
+        </div>
+        <div class="main-posts">
+            <div class="post-box">
+                <img src="img/avatar-1.jpg" alt="">
+                <div class="post-info">
+                    <div class="post-profile">
+                        <div class="post-img">
+                            <img src="/img/car-10.jpg" alt="">
+                        </div>
+                        <h3>Jimmy S</h3>
+                    </div>
+                    <div class="likes"><i class="fa-regular fa-heart"></i>
+                        <span>74.8k</span>
+                        <i class="fa-regular fa-comment"></i>
+                        <span>1.9k</span>
+                    </div>
+                </div>
+            </div>
+            <div class="post-box">
+                <img src="img/avatar-4.jpg" alt="">
+                <div class="post-info">
+                    <div class="post-profile">
+                        <div class="post-img">
+                            <img src="/img/users.png" alt="">
+                        </div>
+                        <h3>Bilal S</h3>
+                    </div>
+                    <div class="likes"><i class="fa-regular fa-heart"></i>
+                        <span>80k</span>
+                        <i class="fa-regular fa-comment"></i>
+                        <span>1k</span>
+                    </div>
+                </div>
+            </div>
+            <div class="post-box">
+                <img src="img/avatar-12.jpg" alt="">
+                <div class="post-info">
+                    <div class="post-profile">
+                        <div class="post-img">
+                            <img src="/img/avatar-10.jpg" alt="">
+                        </div>
+                        <h3>Abubeker B</h3>
+                    </div>
+                    <div class="likes"><i class="fa-regular fa-heart"></i>
+                        <span>7k</span>
+                        <i class="fa-regular fa-comment"></i>
+                        <span>300</span>
+                    </div>
+                </div>
+            </div>
+            <div class="post-box">
+                <img src="img/avatar-9.jpg" alt="">
+                <div class="post-info">
+                    <div class="post-profile">
+                        <div class="post-img">
+                            <img src="/img/avatar-3.jpg" alt="">
+                        </div>
+                        <h3>Anamel Y</h3>
+                    </div>
+                    <div class="likes"><i class="fa-regular fa-heart"></i>
+                        <span>101k</span>
+                        <i class="fa-regular fa-comment"></i>
+                        <span>5k</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+
+    function toggleMenu() {
+        document.querySelector('.sidebar').classList.toggle('active');
+        document.querySelector('.overlay').classList.toggle('active');
+}
+</script>
+</html>
